@@ -1,0 +1,25 @@
+{
+    "name": "contensio/plugin-events",
+    "label": "Events",
+    "description": "Create and manage events with date, time, location, and description. Public events page, single event view, and upcoming events widget for themes.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Events\\EventsServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Events\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": {
+        "placement": "content",
+        "label": "Events",
+        "icon": "bi-calendar-event",
+        "route": "contensio-events.events.index",
+        "permission": "plugins.configure"
+    },
+    "removable": true
+}
